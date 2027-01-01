@@ -23,7 +23,7 @@
 
 ```bash
 gcloud config set project <PROJECT_ID>
-git clone https://github.com/maxyana84-lab/aui-devops-service.git
+git clone https://github.com/Maxim-Shefter/aui-devops-service.git
 cd aui-devops-service
 ```
 
@@ -50,7 +50,7 @@ terraform version        # должно показать "Terraform v1.17.3"
 gcloud auth login
 gcloud auth application-default login
 gcloud config set project <PROJECT_ID>
-git clone https://github.com/maxyana84-lab/aui-devops-service.git
+git clone https://github.com/Maxim-Shefter/aui-devops-service.git
 cd aui-devops-service
 ```
 </details>
