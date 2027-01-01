@@ -25,7 +25,7 @@ variable "letsencrypt_email" {
 variable "git_repo_url" {
   description = "Git repository with the Jenkinsfiles"
   type        = string
-  default     = "https://github.com/maxyana84-lab/aui-devops-service.git"
+  default     = "https://github.com/Maxim-Shefter/aui-devops-service.git"
 }
 
 variable "dockerhub_repo" {

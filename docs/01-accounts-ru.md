@@ -2,7 +2,7 @@
 
 ## A. GitHub (здесь будет лежать весь код)
 
-У тебя уже есть аккаунт GitHub `maxyana84-lab`, поэтому регистрироваться не нужно.
+У тебя уже есть аккаунт GitHub `Maxim-Shefter`, поэтому регистрироваться не нужно.
 
 1. Открой https://github.com/new
 2. **Repository name:** `aui-devops-service`
